@@ -1,0 +1,9 @@
+      condition                       method  Vmax_app  Vmax_SE  Km_app  Km_SE  R2_v_space  RMSE_v_space  R2_reciprocal_space predicted_inhibition
+           none    Non-linear MM (curve_fit)   100.741    1.688   5.074  0.433       0.974         3.717                  NaN             baseline
+           none Lineweaver-Burk (linregress)   100.376    2.255   5.038  0.120       0.974         3.722                0.998             baseline
+    competitive    Non-linear MM (curve_fit)    99.874    1.933   9.925  0.676       0.985         2.850                  NaN          competitive
+    competitive Lineweaver-Burk (linregress)   105.325   23.735  11.570  2.636       0.981         3.148                0.963          competitive
+non-competitive    Non-linear MM (curve_fit)    48.705    0.689   4.553  0.348       0.980         1.601                  NaN      non-competitive
+non-competitive Lineweaver-Burk (linregress)    53.202    1.614   6.663  0.209       0.959         2.306                0.998                mixed
+  uncompetitive    Non-linear MM (curve_fit)    50.157    0.981   2.597  0.376       0.931         2.918                  NaN        uncompetitive
+  uncompetitive Lineweaver-Burk (linregress)    49.501    1.646   2.450  0.099       0.930         2.939                0.982        uncompetitive

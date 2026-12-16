@@ -1,0 +1,9 @@
+condition,method,Vmax_bias_pct,Vmax_IQR_pct,Km_bias_pct,Km_IQR_pct,accuracy_pct
+none,NLS,-0.02,2.64,0.13,11.74,100.0
+none,LB,-0.44,3.03,-0.31,11.99,100.0
+competitive,NLS,-0.16,3.52,-0.63,10.9,99.9
+competitive,LB,0.41,8.38,1.75,22.56,89.8
+non-competitive,NLS,0.05,2.73,-0.15,12.39,97.6
+non-competitive,LB,0.31,4.93,2.96,19.6,79.7
+uncompetitive,NLS,-0.04,2.21,-0.16,13.73,99.9
+uncompetitive,LB,-0.29,2.16,0.83,11.97,100.0

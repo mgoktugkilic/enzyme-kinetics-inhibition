@@ -1,0 +1,9 @@
+condition,method,Vmax_app,Vmax_SE,Km_app,Km_SE,Vmax_change,Km_change,R2_v_space,RMSE_v_space,R2_reciprocal_space,predicted_inhibition,true_inhibition
+none,Non-linear MM (curve_fit),100.741,1.6883,5.0744,0.4325,-,-,0.9743,3.7165,,baseline,none
+none,Lineweaver-Burk (linregress),100.3763,2.2553,5.0377,0.1196,-,-,0.9742,3.7216,0.998,baseline,none
+competitive,Non-linear MM (curve_fit),99.8738,1.9327,9.9245,0.6759,same,up,0.9845,2.8498,,competitive,competitive
+competitive,Lineweaver-Burk (linregress),105.3254,23.7355,11.5704,2.636,same,up,0.9811,3.1483,0.9633,competitive,competitive
+non-competitive,Non-linear MM (curve_fit),48.7053,0.6893,4.5525,0.3484,down,same,0.9802,1.6006,,non-competitive,non-competitive
+non-competitive,Lineweaver-Burk (linregress),53.2018,1.6136,6.6628,0.2087,down,up,0.959,2.3056,0.9979,mixed,non-competitive
+uncompetitive,Non-linear MM (curve_fit),50.1565,0.9813,2.597,0.3755,down,down,0.9307,2.9177,,uncompetitive,uncompetitive
+uncompetitive,Lineweaver-Burk (linregress),49.5007,1.6461,2.4496,0.0995,down,down,0.9297,2.9395,0.9818,uncompetitive,uncompetitive
