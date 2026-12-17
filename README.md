@@ -67,7 +67,7 @@ All random numbers come from `numpy.random.default_rng` with a fixed seed (`SEED
 
 NumPy and pandas were covered in the course (Weeks 6–10: DataFrames, indexing/filtering, data inspection, basic statistics); Matplotlib is used only to plot these arrays and DataFrames.
 
-**Why SciPy was needed:** the course did not cover curve fitting. Estimating Vmax and Km needs (1) a non-linear least-squares fit of the Michaelis–Menten equation and (2) a linear regression with standard errors for the Lineweaver–Burk line. SciPy is built directly on NumPy arrays, and `curve_fit` and `linregress` do exactly these two jobs. Writing our own optimizer would have been less reliable and outside the scope of the project. SciPy was already part of our approved project proposal.
+**SciPy usage:** SciPy (optimize and stats) was covered in Lectures 11 and 12. In this project, `curve_fit` is used for non-linear Michaelis–Menten fitting, while `linregress` is used for Lineweaver–Burk linear regression. SciPy was also included in our original project proposal.
 
 ## Formulas and algorithm
 
